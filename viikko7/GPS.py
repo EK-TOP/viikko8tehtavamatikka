@@ -9,7 +9,7 @@ import streamlit as st
 from streamlit_folium import st_folium
 
 
-DATA_URL = "https://raw.githubusercontent.com/EK-TOP/viikko8tehtavamatikka/main/viikko7"
+DATA_URL = "https://github.com/EK-TOP/viikko8tehtavamatikka/blob/main/viikko7/location/Location.csv"
 TIME = "Time (s)"
 ACCURACY = "Horizontal Accuracy (m)"
 LATITUDE = "Latitude (°)"
